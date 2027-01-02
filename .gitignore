@@ -1,0 +1,7 @@
+/dist/
+/simoni-cloudflare.zip
+/.wrangler/
+/node_modules/
+.env
+.env.*
+!.env.example

@@ -1,0 +1,11 @@
+{
+  "name": "simoni-lavanderia",
+  "compatibility_date": "2026-12-25",
+  "build": {
+    "command": "node scripts/build.mjs"
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

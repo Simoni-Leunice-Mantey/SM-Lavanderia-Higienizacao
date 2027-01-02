@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cartão de compartilhamento da SIMONI (1200×630)</title>
+  <style>
+    @page { size: 1200px 630px; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #142e42;
+      background: linear-gradient(135deg, #f3f7fa 0%, #f4eff9 100%);
+      position: relative;
+    }
+    .texto { position: absolute; left: 64px; top: 52px; width: 548px; }
+    .marca { display: flex; align-items: center; gap: 16px; }
+    .marca img { width: 86px; height: 86px; object-fit: contain; flex-shrink: 0; }
+    .marca strong { display: block; font-size: 27px; line-height: 1.15; letter-spacing: -0.02em; }
+    .marca small { display: block; margin-top: 5px; font-size: 16.5px; color: #526473; }
+    h1 {
+      margin: 46px 0 0; font-size: 64px; line-height: 1.03; font-weight: 700;
+      letter-spacing: -0.04em; text-wrap: balance;
+    }
+    h1 em { font-style: normal; color: #7440a2; }
+    .servicos { margin: 22px 0 0; font-size: 21px; line-height: 1.45; color: #526473; max-width: 520px; }
+    .local {
+      display: flex; align-items: center; gap: 8px; margin: 18px 0 0;
+      font-size: 19px; font-weight: 600; color: #075985;
+    }
+    .local svg { width: 20px; height: 20px; }
+    .contato {
+      display: inline-flex; align-items: center; gap: 12px; margin-top: 26px;
+      padding: 15px 22px; border-radius: 12px; background: #075985; color: white;
+      font-size: 21px; font-weight: 600; line-height: 1.3;
+    }
+    .contato svg { width: 24px; height: 24px; flex-shrink: 0; }
+    .foto {
+      position: absolute; left: 654px; top: 28px; width: 518px; height: 574px;
+      border-radius: 28px; overflow: hidden; background: #223f58;
+      box-shadow: 0 24px 56px rgb(20 46 66 / 24%);
+    }
+    .foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; display: block; }
+    .foto::after {
+      content: ""; position: absolute; inset: 55% 0 0;
+      background: linear-gradient(transparent, rgb(7 30 49 / 78%)); pointer-events: none;
+    }
+    .selo {
+      position: absolute; left: 22px; bottom: 22px; z-index: 1;
+      display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px;
+      border-radius: 10px; background: rgb(255 255 255 / 94%); color: #142e42;
+      font-size: 16px; font-weight: 600;
+    }
+    .selo svg { width: 18px; height: 18px; color: #075985; }
+    svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+</head>
+<body>
+  <div class="texto">
+    <div class="marca">
+      <img src="../img/otimizadas/logo-simoni-512.webp" alt="Logo da SIMONI">
+      <span><strong>Simoni Leunice Mantey</strong><small>Lavanderia &amp; Higienização</small></span>
+    </div>
+    <h1>Cuidado para cada <em>tecido.</em></h1>
+    <p class="servicos">Higienização de sofás, poltronas, colchões e tapetes.</p>
+    <p class="local">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Nova Santa Rosa–PR
+    </p>
+    <div class="contato">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-4.6A8.5 8.5 0 1 1 20 11.5Z"/><path d="M8 11h8m-8 4h5"/></svg>
+      Orçamento pelo WhatsApp · (45) 99847-7656
+    </div>
+  </div>
+  <figure class="foto">
+    <img src="../img/otimizadas/sofa-azul.webp" alt="Sofá azul higienizado pela Simoni">
+    <figcaption class="selo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+      Trabalho real da Simoni
+    </figcaption>
+  </figure>
+</body>
+</html>
